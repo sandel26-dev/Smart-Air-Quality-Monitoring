@@ -52,8 +52,8 @@ Note: This model has not yet been integrated with the ESP32 sensor readings. Fur
 | File | Description |
 |---|---|
 | `hardware/dht11_logger.py` | Reads DHT11 data and records it on the ESP32. |
-| `readings.csv` | Collected temperature and humidity readings. |
-| `analyze_sensor_data.py` | Analyzes sensor data and generates plots. |
+| `data/readings.csv` | Collected temperature and humidity readings. |
+| `software/analyze_sensor_data.py` | Analyzes sensor data and generates plots. |
 
 ## Future Work
 
