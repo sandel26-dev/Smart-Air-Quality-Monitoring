@@ -7,6 +7,31 @@ An embedded system based on ESP32 and MicroPython, designed to monitor environme
 
 The project aims to develop a smart monitoring system that collects sensor data, analyzes environmental conditions, and eventually uses machine learning techniques to support gas-risk prediction.
 
+
+## Project Structure
+
+```text
+Smart-Air-Quality-Monitoring/
+├── hardware/
+│   └── dht11_logger.py
+├── software/
+│   └── analyze_sensor_data.py
+├── data/
+│   └── readings.csv
+├── docs/
+│   ├── hardware_setup.md
+│   └── software_setup.md
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+## Documentation
+
+- [Hardware Setup](docs/hardware_setup.md)
+- [Software Setup](docs/software_setup.md)
+
+
 ## Hardware Components
 
 - ESP32 development board
