@@ -2,7 +2,10 @@
 import pandas as pd
 
 # Read the sensor database
-data = pd.read_csv("readings.csv")
+from pathlib import Path
+
+data_file = Path(__file__).resolve().parent.parent / "data" / "readings.csv"
+data = pd.read_csv(data_file)
 
 # Display the data
 print("Sensor Data:")
