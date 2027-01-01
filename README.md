@@ -26,6 +26,23 @@ Smart-Air-Quality-Monitoring/
 └── .gitignore
 ```
 
+## Experimental Results
+
+The ESP32 and DHT11 sensor were successfully tested. Temperature and humidity readings were collected and analyzed using Python.
+
+**Collected Data:**
+- Number of readings: 14
+- Average temperature: 18.0 °C
+- Average humidity: 52.0 %
+
+**Temperature vs Time**
+
+![Temperature Plot](docs/temperature_plot.png)
+
+**Humidity vs Time**
+
+![Humidity Plot](docs/humidity_plot.png)
+
 ## Documentation
 
 - [Hardware Setup](docs/hardware_setup.md)
