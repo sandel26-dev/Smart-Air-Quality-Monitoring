@@ -12,18 +12,26 @@ The project aims to develop a smart monitoring system that collects sensor data,
 
 ```text
 Smart-Air-Quality-Monitoring/
-├── hardware/
-│   └── dht11_logger.py
-├── software/
-│   └── analyze_sensor_data.py
+│
 ├── data/
-│   └── readings.csv
+│   ├── readings.csv
+│   └── .gitkeep
+│
 ├── docs/
 │   ├── hardware_setup.md
-│   └── software_setup.md
+│   ├── software_setup.md
+│   ├── temperature_plot.png
+│   └── humidity_plot.png
+│
+├── hardware/
+│   └── dht11_logger.py
+│
+├── software/
+│   └── analyze_sensor_data.py
+│
+├── .gitignore
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ## Experimental Results
