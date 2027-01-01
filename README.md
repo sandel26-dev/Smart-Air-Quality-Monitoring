@@ -64,6 +64,32 @@ The ESP32 and DHT11 sensor were successfully tested. Temperature and humidity re
 - Matplotlib
 - GitHub
 
+## How to Run the Project
+
+### 1. Install Python Dependencies
+
+Open a terminal in the project directory and run:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Run the Data Analysis Script
+
+Execute the following command:
+
+```bash
+python software/analyze_sensor_data.py
+```
+
+### 3. View the Results
+
+The script will:
+- Load the collected sensor readings from `data/readings.csv`.
+- Calculate average temperature and humidity.
+- Display the number of recorded measurements.
+- Generate temperature and humidity plots.
+
 ## Current Implementation
 
 The following tasks have been completed:
